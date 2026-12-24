@@ -2,8 +2,7 @@
 
 I build Windows tools in C# and desktop apps in Java and JavaFX. My current project helps PC players use a controller they already own.
 
-أطوّر أدوات لويندوز وتطبيقات سطح مكتب باستخدام C# وJava وJavaFX. حاليًا أشتغل على تسهيل استخدام يد البلايستيشن في ألعاب الكمبيوتر.
-
+أطوّر أدوات وتطبيقات باستخدام جميع لغات البرمجه C# وJava وJavaFX. 
 ## [Turki Control](https://github.com/Hxaal/TurkiControl)
 
 [![Turki Control — DualSense to Xbox 360](https://raw.githubusercontent.com/Hxaal/TurkiControl/main/docs/turki-control.png)](https://github.com/Hxaal/TurkiControl)
